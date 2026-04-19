@@ -1,0 +1,105 @@
+======================================================================
+未在例句中出现的单词统计报告
+======================================================================
+
+分类单词总数: 8107
+在例句中出现过的单词数: 7544
+完全未在例句中出现的单词数: 563
+有专属例句的单词数: 2761
+
+----------------------------------------------------------------------
+按类型统计（未在例句中出现的单词）
+----------------------------------------------------------------------
+
+CET4: 61 个
+CET6: 135 个
+TOEFL: 350 个
+IELTS: 180 个
+
+======================================================================
+完全未在例句中出现的单词列表
+======================================================================
+
+【CET4】(61个):
+accordingto, adverb, anew, babyboom, bounce, browse, bystander, chopstick, cigaret, claw
+clear-cut, clothe, collaborate, comma, condense, cyberspace, democracy, despatch, embarrass, entitle
+excite, flaw, footprint, freeway, fuck, furnish, gramme, grandparent, guideline, headline
+hectare, high-tech, hotdog, hyphen, immigrate, instalment, jetlag, kilogramme, knowhow, loophole
+mechanize, medicare, middle-class, oclock, oftentimes, oughtto, overhear, overwhelm, podcast, proclaim
+quantify, second-hand, smartphone, spokeswoman, sponsor, subtract, volunteer, waggon, webcast, wed
+weekday
+
+【CET6】(135个):
+accordingto, adverb, agitate, ail, anew, animate, antonym, appall, appease, ascribe
+aspire, babyboom, bewilder, bounce, browse, bystander, caption, chopstick, cigaret, claw
+clear-cut, clog, clothe, collaborate, comma, condense, condolence, corrode, cram, credential
+crouch, crumble, culminate, curtail, cyberspace, dedicate, delude, democracy, deplete, derail
+despatch, devastate, displace, dissident, distil, downgrade, dub, elapse, emancipate, embarrass
+entail, entitle, escalate, evoke, excite, flaw, flirt, footprint, freeway, fuck
+furnish, glide, glitter, gramme, grandparent, graze, guideline, headline, hectare, high-tech
+hotdog, humiliate, hyphen, immigrate, inaugurate, indict, instalment, jetlag, judiciary, kilogramme
+knowhow, loophole, lubricate, mar, mechanize, medicare, mentor, middle-class, mindset, oclock
+oftentimes, oppress, oughtto, overhear, overwhelm, pant, passer-by, perplex, persecute, podcast
+proclaim, prosper, proximate, pyramid, quantify, repel, rigour, second-hand, seduce, segregate
+smartphone, snatch, snob, spokeswoman, sponsor, stagnate, stipulate, strangle, stumble, subtract
+syndicate, trillion, tropic, turmoil, underlie, unleash, vibrate, volunteer, waggon, waive
+watt, webcast, wed, weekday, wrestle
+
+【TOEFL】(350个):
+abdominalcavity, accordingto, accountfor, aclusterof, acton, acuteangle, administrate, admittance, adobe, adverb
+agnostic, agreatdeal, albumen, alternatingcurrent, americanrevolution, animalhusbandry, antechamber, anthropoid, antiquate, anumberof
+arbor, archaeopteryx, archipelago, askfor, asteroid, atleast, atonetime, bandmaster, barranca, beableto
+beassociatedwith, beaver, bebasedon, beconcernedwith, bededicatedto, bederivedfrom, befamiliarwith, befamousfor, befilledwith, beinclinedto
+beinvolvedin, beknownas, beknownfor, belongto, bemadefrom, bemadeof, berelatedto, beresistantto, berichin, besimilarto
+besubjectedto, besupposedto, beviewedas, bilateralsymmetry, bipedal, blackhole, blacksmithing, bloodplasma, bloodplatelet, bloodvessel
+botanical, bounce, breakawayfrom, bringabout, burgeon, bymeansof, carryon, celestialbody, celestialmechanics, cellnucleus
+cellwall, chimp, chimpanzee, chug, claw, coagulum, coarse-grained, coelenterate, comefrom, commode
+concavelens, concentrateon, condense, confederacy, congest, consistin, consistof, contraryto, contributeto, convexlens
+coppersmith, cosmicdust, cosmogony, cowshed, cranialnerve, crisscross, crossbreeding, crouch, culminate, cynic
+dairycattle, datebackto, dealwith, dedicate, democrat, dependon, devastate, devoteto, differfrom, digestivesystem
+directcurrent, dissolvent, divergent, doubter, drainageditch, drake, drap, drow, dueto, electriccharge
+electriccircuit, electriccurrent, endocrinesystem, entail, equilateraltriangle, escarpment, ethnology, evoke, excite, exteriorangle
+extol, federalgovernment, feedon, fine-grained, fixedstar, flaw, floralleaf, folksong, foodchain, footstep
+forbears, frigidzone, fullmoon, furnish, gatherin, geomagnetic, giveoff, givewayto, glacialepoch, glaciology
+graze, grazingland, greenhouseeffect, handedness, herbivore, hexagon, hexahedron, highland, hogweed, huntingdog
+ichthyosaur, immunesystem, inadditionto, incomparisonwith, infest, infraredray, inheritor, inhonorof, innature, inrelationto
+inresponseto, insectifuge, inspiteof, interferewith, interiorangle, intermsof, interstellarspace, inthat, inthefuture, isoscelestriangle
+keg, kestrel, lea, leadto, limner, linearalgebra, linsey-woolsey, lunareclipse, magnifier, meander
+metagalaxy, metropolis, milkyway, millionth, minorplanet, minuscule, minutely, molt, mountainchain, mountainrange
+municipality, musicalinstrument, needlework, neoclassical, nervecenter, nerveending, noone, nostril, obtuseangle, oclock
+olfactory, onaccountof, opticalfiber, orangutan, orb, outgrow, outlying, overwhelm, ovum, owingto
+ozonelayer, pagan, passageway, pedagogy, percapita, percussioninstrument, pervasive, physicalchange, pickaxe, pincers
+pinhead, planetoid, platetectonics, plummet, pollinate, pollination, polygon, polyhedral, polyhedron, potentialenergy
+pretension, probabilitytheory, proclaim, proponent, prosper, pterosaur, publicize, puddle, pueblo, pyramid
+qso, quadrangle, radicalism, rearrange, rectangle, redbloodcell, referto, refurbish, regardlessof, relyon
+repel, resolvent, reston, resultfrom, resultin, retailer, righttriangle, rodent, scalenetriangle, scarp
+scull, seacucumber, segregate, seism, semisphere, serveas, setabout, settledown, shootingstar, silversmith
+skyrocket, smithing, solareclipse, solarsystem, spheroid, spheroidal, spiderweb, spiky, spinalcolumn, spinalcord
+sponsor, spreadout, stallion, starfish, starlet, staticelectricity, stipulate, streamlet, strikingly, stringedinstrument
+subdivide, subjugation, suborder, subside, subsidize, subsist, substitutefor, subtract, sunray, superheat
+supplant, survivalofthefittest, sward, takeplace, temperatezone, tendto, tenement, tentacle, tetrahedron, toagreatextent
+trillion, tropic, tyrannical, ultravioletradiation, underlie, undernutrition, unravel, upperjaw, upsidedown, urbanite
+useup, usherin, vaccinate, vacuumtube, vibrate, vibrissa, volatilize, volcaniceruption, volcanicvent, waterbuffalo
+watervapor, wholesaler, wildboar, wildduck, windswept, wispy, woof, worthyof, wren, wrongdoing
+
+【IELTS】(180个):
+abbreviate, abscond, acquit, admittance, adobe, agitate, ailment, amble, annihilate, appease
+ascribe, aspire, astound, authorise, backfire, bailout, beaver, beneficent, bequeath, bewilder
+blue-chip, bounce, brandish, burgeon, calibre, caption, circumscribe, civilisation, clich, coax
+colossal, condense, confiscate, consign, corrode, criticise, culminate, daunting, decry, dedicate
+deflate, delude, democracy, deplete, destitute, devastate, digression, disfigure, displace, divergent
+elapse, elude, embarrass, emphasise, entitle, escalate, escalator, evoke, excite, extol
+feud, flaunt, flaw, fledgling, flint, footstep, foregoing, foreshadow, furnish, garb
+generalise, glide, glitter, gnaw, goad, gobble, grass-roots, graze, hallowed, harassment
+headline, hectare, heighten, heretic, hilarious, holistic, humiliate, incipient, increment, indict
+indignity, individualism, infest, insignificant, instalment, intensify, jeopardise, lubricate, maltreat, meditate
+memorise, minimise, modernisation, nascent, nostril, oppress, organisation, outstrip, overhear, painkiller
+palatable, paltry, pantomime, pedagogy, perplex, persecute, pervade, pervasive, plagiarism, platitude
+pliable, predictable, proclaim, prologue, proponent, prosper, protract, puddle, pyramid, rankle
+ravage, recipient, recline, rectangle, repatriate, repel, reverent, revile, revitalisation, revitalise
+rigour, roster, second-hand, seduce, segregate, shanty, shimmer, shoal, shun, snatch
+specialise, sponsor, stabilise, sterilise, stipulate, strangle, stumble, subordination, subside, subsidise
+subtitle, subtract, supersede, syndicate, tamper, tenable, terrify, turmoil, unconvincing, underemployment
+unravel, upheaval, uproot, utilisation, vibrate, virtuoso, volunteer, voracious, waive, wrestle
+
+======================================================================

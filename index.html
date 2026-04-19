@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn words through English sentences</title>
+    <!-- DNS预解析 -->
+    <link rel="dns-prefetch" href="//33tc.net">
+    <!-- 预连接到目标网站 -->
+    <link rel="preconnect" href="https://33tc.net" crossorigin>
+    <!-- 引入CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="cat-all">
+    <div class="header">
+        <h1>Learn words through English sentences</h1>
+        <div class="controls">
+            <div class="category-filter">
+                <span>单词类型:</span>
+                <select class="category-select" id="categorySelect">
+                    <option value="all">全部</option>
+                    <option value="cet4">四级</option>
+                    <option value="cet6">六级</option>
+                    <option value="toefl">托福</option>
+                    <option value="ielts">雅思</option>
+                </select>
+
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="输入单词搜索...">
+                <button class="search-btn" id="searchBtn">查询</button>
+            </div>
+            <div class="pagination">
+                <button id="prevPage">上一页</button>
+                <span>第 <span id="currentPage">1</span> / <span id="totalPages">1</span> 页</span>
+                <button id="nextPage">下一页</button>
+                <input type="number" id="pageInput" class="page-input" placeholder="页码" min="1" style="width: 60px; padding: 5px; margin-left: 10px;">
+                <button id="goPageBtn" class="search-btn" style="margin-left: 5px;">跳转</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-container">
+        <div class="panel" style="flex: 1;">
+            <div class="panel-header">
+                <span>学习列表</span>
+                <div class="panel-actions">
+                    <button id="highlightWords">高亮</button>
+                    <button id="exportExcel">导出</button>
+                    <button id="toggleLeftTrans">隐藏翻译</button>
+                </div>
+            </div>
+            <div class="panel-content" id="learningList">
+                <div class="loading">正在加载数据...</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="stats">
+        <span>总例句: <strong id="totalCount">0</strong></span>
+    </div>
+
+    <!-- 引入JS -->
+    <script src="app.js"></script>
+</body>
+</html>
